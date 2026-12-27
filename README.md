@@ -93,17 +93,14 @@ MODEL=gemini-flash-lite-latest
 
 Alternatively, configure Ollama if you want to use a local LLM.
 
-**5. Add your datasets**
 
-Place the telecom CSV file at `data/offres.csv` and PDF catalogs inside `data/pdfs/`.
-
-**6. Build the vector database**
+**5. Build the vector database**
 
 ```bash
 python ingest.py
 ```
 
-**7. Run the application**
+**6. Run the application**
 
 ```bash
 streamlit run app.py
